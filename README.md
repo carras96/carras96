@@ -30,17 +30,12 @@
 
 <h2> Connect with me <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="100px"> </h2>
 
-<a href="mailto:bk.nguyenvanquy@gmail.com"> <img width="32px" align="center" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/gmail.svg"/> </a>
+<a href="mailto:bk.nguyenvanquy@gmail.com"> <img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a>
 <a href="https://www.github.com/carras96"> <img width="32px" align="center" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg"/> </a>
 
 <br>
 <br>
 <br>
 
-[![Quy's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=carras96&theme=tokyo-night)](https://github.com/carras96)
-
 | ![Quy's github stats](https://github-readme-stats.vercel.app/api?username=carras96&show_icons=true&theme=tokyonight) | ![Quy's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=carras96&theme=tokyonight) |
 | --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=carras96&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=carras96&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
-
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight)
